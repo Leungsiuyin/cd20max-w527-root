@@ -1,0 +1,6 @@
+id=watch_netfix
+name=Watch NetFix 看门狗
+version=v5.1
+versionCode=511
+author=owner
+description=开机注网看门狗: 监测2小时, 未注册或驻留错误网络时自动强制重搜(飞行模式/RIL重启), 兜底整机重启. 日志: /data/local/tmp/netfix.log. 在模块列表开关即可启停.

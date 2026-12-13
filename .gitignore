@@ -1,0 +1,93 @@
+# ===== 设备备份、镜像与闪存数据：一律禁止入库 =====
+*.img
+*.bin
+*.lz4
+*.pac
+*.mbn
+*.elf
+*.fd
+*.hex
+partition_*.xml
+fullbackup/
+backup/
+watch-backup/
+brom-out/
+readback/
+dump/
+
+# NV、基带、标识与隐私数据
+*prodnv*
+*fixnv*
+*runtimenv*
+*imei*
+*serial*
+*nv-backup*
+*.qcn
+*.efs
+
+# ===== 签名密钥、凭据与本机配置 =====
+*.pem
+*.key
+*.pk8
+*.p12
+*.pfx
+*.jks
+keystore*
+debug.keystore
+platform.x509.pem
+*.keystore
+w527-env.local.sh
+
+# ===== 第三方二进制/归档：只保留官方来源链接 =====
+*.exe
+*.dll
+*.sys
+*.apk
+!netmon/apk/NetMon-v11.apk
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# ===== Android/Java 构建产物 =====
+netmon/build/
+build/
+out/
+gen/
+obj/
+*.class
+*.dex
+*.ap_
+*.idsig
+*.apk.idsig
+*.aab
+
+# ===== 日志、抓包、临时文件 =====
+*.log
+logs/
+captures/
+netstate*.txt
+bugreport*.txt
+dumpstate*.txt
+*.trace
+*.hprof
+
+# ===== 编辑器/系统/本地工具 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
+__pycache__/
+*.pyc
+
+# ===== tools 内置开源工具：整体放行，再排除不可重传的 locked/ =====
+!tools/**
+tools/locked/
+
+# ===== work 运行工作目录：备份、镜像、日志一律不入库 =====
+work/*
+!work/.gitkeep

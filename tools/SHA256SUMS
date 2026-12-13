@@ -1,0 +1,12 @@
+# vendor 目录内置工具与锁定资源指纹（sha256sum 格式）
+# 内置工具：
+76055314e4e69641fb889e88b858bcc14b50aff06f197e5f8d5a112ba2e13ed7  spd_dump/libusb-1.0.dll
+028af3fec027a79b4e7073e2d7582d93732b3de66555385008259e558659e358  spd_dump/spd_dump.exe
+e5a664a38db623da00f080219bc0ee60a640a9dc4a872803616fae4938ac749b  avbtool/avbtool.py
+db934487d162e7b60ce25c2acd6ed1deaf3ac14b0615d1f0626f204179064e5b  kp/kpimg
+3826c46eef06fbd13563eeedb2d8b41598f71c2a172bc518daf42f340062c865  kp/kptools-android
+f7686c4960cf70c2ebc5c500a73a8cfc04541b730c18f1c5c21329889b137f45  ecj/ecj.jar
+# 锁定资源（用户自行放入 locked/ 后一并校验）：
+a3e7d44dba883c5d7fea4a113097f62ce6c9223e0f72baee054ac70e83eee68d  locked/fdl1-sign.bin
+61f03e4d9aefd3c1ef467df74773da7bc57cbfd21c5207065c4af7d2aa7a81db  locked/fdl2-sign.bin
+d7352aa740a6d73dd9a454db98ed9b018580bfc2940cc7f38512b2918abae97c  locked/rsa4096_boot.pem

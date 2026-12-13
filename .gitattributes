@@ -1,0 +1,13 @@
+#  shell 脚本在设备端执行，必须保留 LF，避免 /system/bin/sh 解析失败。
+*.sh text eol=lf
+service.sh text eol=lf
+customize.sh text eol=lf
+uninstall.sh text eol=lf
+
+*.java text eol=lf
+*.xml text eol=lf
+*.md text eol=lf
+*.prop text eol=lf
+
+# 二进制发布物不做换行转换。
+*.apk binary

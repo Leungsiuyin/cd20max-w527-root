@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NetMon2 所需的 signature|privileged 权限白名单；普通安装不适用。 -->
+<permissions>
+    <privapp-permissions package="com.watch.netmon2">
+        <permission name="android.permission.MODIFY_PHONE_STATE" />
+    </privapp-permissions>
+</permissions>
